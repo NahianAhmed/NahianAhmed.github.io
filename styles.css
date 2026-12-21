@@ -421,5 +421,49 @@ body {
     .profile-image {
         width: 150px;
         height: 150px;
+        margin: 0 auto;
+    }
+
+    /* Show the photo above the name and contact details */
+    .hero-section .grid-2 > .text-center {
+        order: -1;
+    }
+
+    .hero-section {
+        padding: 5.5rem 0 1rem;
+    }
+
+    /* Give text more width inside cards */
+    .card {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .experience-item,
+    .education-item,
+    .hobby-item,
+    .skill-item {
+        padding: 1.25rem;
+    }
+
+    /* Tighter vertical rhythm between sections */
+    .section {
+        padding: 2.5rem 0;
+    }
+
+    .section-title {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Stack job/degree header so the date sits under the company, not in a narrow column */
+    .experience-item > .flex,
+    .education-item > .flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    /* Keep the social label on its own line so all icons stay together */
+    .social-links > span {
+        flex-basis: 100%;
     }
 }
